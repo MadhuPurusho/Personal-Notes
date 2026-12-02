@@ -11,10 +11,24 @@
             "id": "4c826d4a008d5188",
             "type": "leaf",
             "state": {
-              "type": "hearth-home-view",
-              "state": {},
-              "icon": "hearth-crystal",
-              "title": "Home"
+              "type": "markdown",
+              "state": {
+                "file": "README.md",
+                "mode": "source",
+                "source": false,
+                "backlinks": true,
+                "backlinkOpts": {
+                  "collapseAll": false,
+                  "extraContext": false,
+                  "sortOrder": "alphabetical",
+                  "showSearch": false,
+                  "searchQuery": "",
+                  "backlinkCollapsed": false,
+                  "unlinkedCollapsed": true
+                }
+              },
+              "icon": "lucide-file",
+              "title": "README"
             }
           }
         ]
@@ -221,6 +235,7 @@
   },
   "active": "4c826d4a008d5188",
   "lastOpenFiles": [
+    "README.md",
     "Class 9 Physics.md",
     "Summary - Letter Writing.md",
     "Summary - Glimpses of India.md",
@@ -246,7 +261,6 @@
     "Forces in Fluids.md",
     "Acids Bases and Salts.md",
     "Chemical Reactions and Equations.md",
-    "Tissue culture.md",
     "Nationalism in india.pdf",
     "The rise of nationalism.pdf",
     "Water Resources.pdf",
