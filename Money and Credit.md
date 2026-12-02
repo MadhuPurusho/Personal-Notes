@@ -1,4 +1,4 @@
-TAGS: [[economics]]
+TAG: [[economics]]
 
 ## 1. Money as a Medium of Exchange
 

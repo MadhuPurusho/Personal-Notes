@@ -1,4 +1,4 @@
-TAGS: [[economics]]
+TAG: [[economics]]
 
 ## Formal Sector of Credit
 

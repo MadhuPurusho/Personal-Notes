@@ -1,4 +1,4 @@
-TAGS: [[maths]]
+TAG: [[maths]]
 
 ### **Question 1**
 

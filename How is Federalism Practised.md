@@ -1,4 +1,4 @@
-TAGS: [[politics]]
+TAG: [[politics]]
 
 # How Federalism is Practised
 

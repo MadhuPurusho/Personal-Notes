@@ -1,4 +1,4 @@
-TAGS: [[geography]]
+TAG: [[geography]]
 
 ## Meaning of Resources
 

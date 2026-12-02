@@ -1,4 +1,4 @@
-TAGS: [[english]]
+TAG: [[english]]
 
 ### 1. Overview & Theme
 

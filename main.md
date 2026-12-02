@@ -1,4 +1,4 @@
-# *PDF's*
----
-[[Grammar Worksheet.pdf]] - English
-[[Water Resources.pdf]] - Geography
+# PDFs
+
+- [[Grammar Worksheet.pdf]] - English
+- [[Water Resources.pdf]] - Geography

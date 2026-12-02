@@ -1,15 +1,16 @@
+TAG: [[english]]
+
 # Class 10 English Grammar | Board Exam Notes
 
 ## Chapter: Determiners
+
 *CBSE English Language and Literature (Grammar Section)*
 
 > **Core Concept:** A **Determiner** is a word placed before a noun to limit, specify, or clarify its meaning. It points out *which one*, *whose*, *how much*, or *how many*. Unlike descriptive adjectives, determiners do not describe traits; they fix the reference of the noun.
 
 ---
 
-## Story Overview & Key Categories
-
-### Major Categories of Determiners
+## Categories of Determiners
 
 | Category | Definition / Role | Key Examples |
 | :--- | :--- | :--- |

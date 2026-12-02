@@ -1,4 +1,4 @@
-TAGS: [[geography]]
+TAG: [[geography]]
 
 ## 1. What is a Resource?
 

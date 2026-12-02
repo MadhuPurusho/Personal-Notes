@@ -1,4 +1,4 @@
-TAGS: [[politics]]
+TAG: [[politics]]
 
 Belgian leaders took a path opposite to Sri Lanka's by recognizing regional and cultural differences. Between 1970 and 1993, they amended their constitution **four times** to create an innovative governance model.
 

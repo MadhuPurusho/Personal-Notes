@@ -1,4 +1,5 @@
-TAGS: [[english]]
+TAG: [[english]]
+
 ## Chapter 5: Footprints Without Feet
 *By H.G. Wells*
 

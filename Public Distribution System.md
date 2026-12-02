@@ -1,4 +1,5 @@
-TAGS: [[economics]], [[Developement]]
+TAG: [[economics]], [[Development]]
+
 ## Meaning
 
 The Public Distribution System (PDS) is a government system that distributes essential food items to people at subsidised prices through fair price shops.

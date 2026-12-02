@@ -1,4 +1,4 @@
-TAGS: [[history]]
+TAG: [[history]]
 
 ## Who was Giuseppe Mazzini?
 

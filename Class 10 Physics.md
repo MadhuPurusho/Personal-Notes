@@ -1,4 +1,4 @@
-TAGS: [[physics]]
+TAG: [[physics]]
 
 ### 1. Light – Reflection and Refraction
 

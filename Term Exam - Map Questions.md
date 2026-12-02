@@ -1,4 +1,4 @@
-TAGS: [[history]], [[geography]]
+TAG: [[history]], [[geography]]
 
 # Geography - Dams
 

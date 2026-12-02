@@ -1,4 +1,4 @@
-TAGS: [[main]]
+TAG: [[main]]
 
 ### **CBSE Class 10 Complete Chapter Checklist**
 

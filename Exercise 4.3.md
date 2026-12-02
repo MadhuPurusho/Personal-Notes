@@ -1,4 +1,4 @@
-TAGS: [[maths]]
+TAG: [[maths]]
 
 For a quadratic equation $ax^2 + bx + c = 0$, the **Discriminant ($D$)** is given by:
 

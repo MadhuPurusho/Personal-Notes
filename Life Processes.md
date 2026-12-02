@@ -1,4 +1,4 @@
-TAGS: [[biology]]
+TAG: [[biology]]
 
 # 🧬 Life Processes — Class 10 Biology Notes
 

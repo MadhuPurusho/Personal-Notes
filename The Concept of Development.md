@@ -1,4 +1,5 @@
-TAGS: [[economics]], [[Developement]]
+TAG: [[economics]], [[Development]]
+
 ## Meaning of Development
 
 Development refers to the improvement in the quality of life and well-being of people.

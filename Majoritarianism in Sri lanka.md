@@ -1,4 +1,4 @@
-TAGS: [[politics]]
+TAG: [[politics]]
 
 **Majoritarianism:** A belief that the majority community should be able to rule a country in whichever way it wants, completely disregarding the wishes and needs of the minority.
 

@@ -1,4 +1,5 @@
-TAGS: [[english]]
+TAG: [[english]]
+
 ## Chapter 4: A Question of Trust
 *By Victor Canning*
 

@@ -1,4 +1,4 @@
-TAGS: [[maths]]
+TAG: [[maths]]
 
 ### **Question 1: Find the roots of the following quadratic equations by factorisation**
 

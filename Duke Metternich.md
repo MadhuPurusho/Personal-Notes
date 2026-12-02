@@ -1,4 +1,5 @@
-TAGS: [[history]]
+TAG: [[history]]
+
 ## Who was Duke Metternich?
 
 Duke Klemens von Metternich was the Austrian Chancellor and a leading conservative statesman in Europe during the 19th century.

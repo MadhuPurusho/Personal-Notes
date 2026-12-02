@@ -1,4 +1,4 @@
-TAGS: [[politics]]
+TAG: [[politics]]
 
 Power is divided among different organs of government placed at the same level—**Legislature, Executive, and Judiciary**.
 

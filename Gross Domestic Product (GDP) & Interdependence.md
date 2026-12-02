@@ -1,4 +1,4 @@
-TAGS: [[economics]]
+TAG: [[economics]]
 
 ## Gross Domestic Product (GDP)
 

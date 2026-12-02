@@ -1,4 +1,4 @@
-TAGS: [[history]]
+TAG: [[history]]
 
 ## 1. First World War, Khilafat, and Non-Cooperation (Pages 29–33)
 

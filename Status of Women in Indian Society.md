@@ -1,4 +1,4 @@
-TAGS: [[politics]]
+TAG: [[politics]]
 
 # Status of Women in Indian Society
 

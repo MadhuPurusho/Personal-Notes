@@ -1,4 +1,4 @@
-TAGS: [[maths]]
+TAG: [[maths]]
 
 ### **Question 1: Form the pair of linear equations in the following problems, and find their solutions graphically.**
 

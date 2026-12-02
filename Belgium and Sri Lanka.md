@@ -1,4 +1,4 @@
-TAGS: [[politics]]
+TAG: [[politics]]
 
 # Belgium
 Belgium is a small European country with borders shared with France, the Netherlands, Germany, and Luxembourg.
@@ -19,12 +19,12 @@ Belgium is a small European country with borders shared with France, the Netherl
 
 The minority French-speaking population was relatively wealthy and influential. The majority Dutch-speaking population received benefits of economic development and education much later, leading to tension in the 1950s and 1960s.
 
-# Sri lanka
+# Sri Lanka
 Sri Lanka is an island nation located off the southern coast of Tamil Nadu, India, which gained independence in 1948.
 
 ```
 ┌──────────────────────────────────────────────────────────┐
-│                  SRI LANKA POPULATION                    │
+│                  Sri Lanka POPULATION                    │
 ├───────────────────────────┬──────────────────────────────┤
 │ Sinhala Speakers (74%)    │ Tamil Speakers (18%)         │
 │ Religion: Buddhist        │ Sri Lankan Tamils (13%)      │

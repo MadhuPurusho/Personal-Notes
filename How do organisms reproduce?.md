@@ -1,3 +1,5 @@
+TAG: [[biology]]
+
 ## 1. Introduction to Reproduction & DNA Copying
 
 - **Reproduction:** The biological process by which living organisms give rise to new individuals of the same species, ensuring the continuity of life.
@@ -11,7 +13,8 @@
     - **Variations:** DNA replication is not 100% accurate; slight inaccuracies lead to variations.
         
 
-> [!info] Importance of Variation Variations help species adapt to changing environmental conditions (e.g., global warming, chemical changes) and increase their survival chances over time, driving evolution.
+> [!info] Importance of Variation
+> Variations help species adapt to changing environmental conditions (e.g., global warming, chemical changes) and increase their survival chances over time, driving evolution.
 
 ## 2. Modes of Asexual Reproduction
 

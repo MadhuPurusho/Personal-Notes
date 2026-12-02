@@ -4,35 +4,11 @@
     "type": "split",
     "children": [
       {
-        "id": "ef46b11204bcf458",
+        "id": "67715fdaf9860472",
         "type": "tabs",
         "children": [
           {
-            "id": "d2c226f40992a08d",
-            "type": "leaf",
-            "state": {
-              "type": "markdown",
-              "state": {
-                "file": "📚 Study plan..md",
-                "mode": "source",
-                "source": false,
-                "backlinks": true,
-                "backlinkOpts": {
-                  "collapseAll": false,
-                  "extraContext": false,
-                  "sortOrder": "alphabetical",
-                  "showSearch": false,
-                  "searchQuery": "",
-                  "backlinkCollapsed": false,
-                  "unlinkedCollapsed": true
-                }
-              },
-              "icon": "lucide-file",
-              "title": "📚 Study plan."
-            }
-          },
-          {
-            "id": "3936d807e36bfa99",
+            "id": "4c826d4a008d5188",
             "type": "leaf",
             "state": {
               "type": "hearth-home-view",
@@ -41,8 +17,7 @@
               "title": "Home"
             }
           }
-        ],
-        "currentTab": 1
+        ]
       }
     ],
     "direction": "vertical"
@@ -244,37 +219,37 @@
       "pdf-plus:PDF++: Toggle auto-paste": false
     }
   },
-  "active": "3936d807e36bfa99",
+  "active": "4c826d4a008d5188",
   "lastOpenFiles": [
+    "Class 9 Physics.md",
+    "Summary - Letter Writing.md",
+    "Summary - Glimpses of India.md",
+    "Summary - Determiners.md",
+    "Summary - Subject-Verb Agreement.md",
+    "Summary - Reported Speech.md",
+    "Summary - Tenses.md",
+    "Summary - Analytical Report.md",
+    "Summary - The Necklace.md",
+    "Summary - The Making of a Scientist.md",
+    "Summary - The Tale of Custard the Dragon.md",
+    "Summary - Fog.md",
+    "Summary - The Trees.md",
+    "Summary - Madam Rides the Bus.md",
+    "Summary - Mijbil the Otter.md",
+    "Board Exam/README.md",
+    "Class 10 Physics.md",
     "📚 Study plan..md",
     "📚 Board exam syllabus..md",
     "main.md",
-    "Class 9 Physics.md",
-    "Class 10 Physics.md",
     "Accomodation in Belgium.md",
     "Matter in Our Surroundings.md",
     "Forces in Fluids.md",
     "Acids Bases and Salts.md",
     "Chemical Reactions and Equations.md",
     "Tissue culture.md",
-    "How do organisms reproduce?.md",
-    "Control and Coordination.md",
-    "Life Processes.md",
-    "Photosynthesis.md",
-    "Key Features of Federalism.md",
-    "Forms of Communalism in Politics.md",
-    "How is Federalism Practised.md",
-    "Nationalism in india.md",
     "Nationalism in india.pdf",
     "The rise of nationalism.pdf",
-    "German Unification.md",
-    "The rise of Nationalism in Europe.md",
-    "Giuseppe Mazzini.md",
-    "Duke Metternich.md",
-    "Zollverein.md",
     "Water Resources.pdf",
-    "Water Resources.md",
-    "Term Exam - Map Questions.md",
     "Attachments.../Pasted image 20260923203247.png",
     "Grammar Worksheet.pdf",
     "Templates...",

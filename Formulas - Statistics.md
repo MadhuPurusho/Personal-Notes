@@ -1,4 +1,4 @@
-TAGS: [[maths]]
+TAG: [[maths]]
 
 [[Exercise 13.1]],[[Exercise 13.2]],[[Exercise 13.3]]
 ## 1. Overview & Measures of Central Tendency

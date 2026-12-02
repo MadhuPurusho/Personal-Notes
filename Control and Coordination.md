@@ -1,4 +1,5 @@
-TAGS: [[biology]]
+TAG: [[biology]]
+
 ## 1. Introduction to Control and Coordination
 
 - **Stimulus:** Any change in the external or internal environment to which an organism responds (e.g., light, heat, cold, sound, touch).

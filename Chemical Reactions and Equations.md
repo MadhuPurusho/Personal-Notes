@@ -1,4 +1,4 @@
-TAGS: [[chemistry]]
+TAG: [[chemistry]]
 
 ## 1. Chemical Reaction & Chemical Equation
 

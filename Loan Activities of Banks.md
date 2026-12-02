@@ -1,4 +1,5 @@
-TAGS: [[economics]]
+TAG: [[economics]]
+
 ## Meaning
 
 Banks accept deposits from people and use a major portion of these deposits to provide loans to borrowers.

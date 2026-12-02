@@ -1,4 +1,4 @@
-TAGS: [[english]]
+TAG: [[english]]
 
 # Class 10 English Grammar 
 

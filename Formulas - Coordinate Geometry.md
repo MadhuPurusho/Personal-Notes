@@ -1,4 +1,4 @@
-TAGS: [[maths]]
+TAG: [[maths]]
 
 [[Exercise 7.1]], [[Exercise 7.2]]
 ## 1. Core Concepts and Formulas

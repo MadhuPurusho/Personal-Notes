@@ -1,4 +1,4 @@
-TAGS: [[biology]]
+TAG: [[biology]]
 
 # Tissue Culture (Plant Tissue Culture)
 

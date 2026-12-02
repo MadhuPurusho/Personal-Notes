@@ -1,4 +1,5 @@
-TAGS: [[english]]
+TAG: [[english]]
+
 ## Chapter Overview: Nelson Mandela: Long Walk to Freedom
 
 **Author:** Nelson Mandela  

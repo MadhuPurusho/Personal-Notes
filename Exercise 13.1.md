@@ -1,4 +1,4 @@
-TAGS: [[maths]]
+TAG: [[maths]]
 
 # Class 10 NCERT Maths — Chapter 13: Statistics
 ## Exercise 13.1 (Mean of Grouped Data)

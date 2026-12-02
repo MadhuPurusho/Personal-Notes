@@ -1,4 +1,4 @@
-TAGS: [[economics]]
+TAG: [[economics]]
 
 ## Meaning
 

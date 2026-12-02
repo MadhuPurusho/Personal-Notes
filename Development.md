@@ -1,4 +1,4 @@
-TAGS: [[economics]]
+TAG: [[economics]]
 
 ## 1. What Development Promises – Different People, Different Goals
 

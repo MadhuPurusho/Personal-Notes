@@ -1,4 +1,4 @@
-TAGS: [[maths]]
+TAG: [[maths]]
 
 [[Exercise 5.1]],[[Exercise 5.2]],[[Exercise 5.3]]
 ## 1. Standard Form and Core Definitions

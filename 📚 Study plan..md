@@ -1,4 +1,4 @@
-TAGS: [[main]]
+TAG: [[main]]
 
 ### **100-Day CBSE Class 10 Daily Study Plan**
 

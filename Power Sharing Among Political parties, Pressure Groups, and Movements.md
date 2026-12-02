@@ -1,4 +1,4 @@
-TAGS: [[politics]]
+TAG: [[politics]]
 
 Citizens in a democracy choose among political competitors to ensure power does not stay in one hand.
 

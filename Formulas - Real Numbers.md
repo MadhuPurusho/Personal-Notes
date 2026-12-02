@@ -1,4 +1,4 @@
-TAGS: [[maths]]
+TAG: [[maths]]
 
 [[Exercise 1.1]], [[Exercise 1.2]], 
 ### 1. Overview & Classification of Real Numbers

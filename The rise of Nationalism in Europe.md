@@ -1,4 +1,4 @@
-TAGS: [[history]]
+TAG: [[history]]
 
 ### 1. The French Revolution & the Idea of the Nation
 

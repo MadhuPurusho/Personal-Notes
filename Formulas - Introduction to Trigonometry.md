@@ -1,4 +1,4 @@
-TAGS: [[maths]]
+TAG: [[maths]]
 
 [[Exercise 8.1]],[[Exercise 8.2]],[[Exercise 8.3]]
 ## 1. Introduction to Trigonometry

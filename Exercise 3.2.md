@@ -1,4 +1,4 @@
-TAGS: [[maths]]
+TAG: [[maths]]
 
 ### **Question 1: Solve the following pair of linear equations by the Substitution Method.**
 

@@ -1,4 +1,4 @@
-TAGS: [[geography]]
+TAG: [[geography]]
 
 ## 1. Water Scarcity and the Need for Conservation
 

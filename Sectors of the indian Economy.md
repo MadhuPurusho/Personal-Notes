@@ -1,4 +1,4 @@
-TAGS: [[economics]]
+TAG: [[economics]]
 
 ## 1. Classification Based on the Nature of Economic Activity
 

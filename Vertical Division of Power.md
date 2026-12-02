@@ -1,4 +1,4 @@
-TAGS: [[politics]]
+TAG: [[politics]]
 
 Power is shared among governments at different levels—from higher levels down to local levels.
 

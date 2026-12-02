@@ -1,4 +1,4 @@
-TAGS: [[politics]]
+TAG: [[politics]]
 
 Power is distributed among various religious, linguistic, or socially disadvantaged groups.
 

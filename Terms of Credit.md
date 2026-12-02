@@ -1,4 +1,4 @@
-TAGS: [[economics]]
+TAG: [[economics]]
 
 Terms of credit are the conditions under which a lender provides a loan to a borrower.
 

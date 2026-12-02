@@ -1,4 +1,4 @@
-TAGS: [[geography]]
+TAG: [[geography]]
 
 ## 1. Biodiversity and Flora & Fauna in India
 

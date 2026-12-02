@@ -1,4 +1,4 @@
-TAGS: [[history]]
+TAG: [[history]]
 
 # Unification of Germany
 

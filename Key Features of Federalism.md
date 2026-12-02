@@ -1,4 +1,4 @@
-TAGS: [[politics]]
+TAG: [[politics]]
 
 **Federalism** is a system of government in which power is divided between a central authority and various constituent units of the country
 

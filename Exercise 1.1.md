@@ -1,4 +1,4 @@
-FTAGS: [[maths]]
+TAG: [[maths]]
 
 ### **Question 1: Express each number as a product of its prime factors**
 
