@@ -1,52 +1,66 @@
-# My CBSE Class 10 notebook
+# Personal Notes
 
-I use this Obsidian vault to keep my chapter notes, worked maths examples and exam practice in one place. You can read the notes right here on GitHub. Pick a chapter below, or press **t** on the repository page and type part of a filename.
+This is my CBSE Class 10 notebook. I keep my chapter notes, formula sheets, worked exercises and revision plans together in an Obsidian vault. You can also read them directly on GitHub.
 
-[Board exam syllabus](./%F0%9F%93%9A%20Board%20exam%20syllabus..md) · [100-day study plan](./%F0%9F%93%9A%20Study%20plan..md) · [Subject notes](#study-notes-by-subject) · [PDF index](./main.md) · [Practice papers](#board-exam-practice)
+[Chapter checklist](./%F0%9F%93%9A%20Board%20exam%20syllabus..md) · [100-day study plan](./%F0%9F%93%9A%20Study%20plan..md) · [PDF index](./main.md) · [Board exam papers](https://github.com/MadhuPurusho/Board-Exam-PYQs-And-Sample-Papers)
 
-## History in five pictures
+## Browse by subject
 
-Each picture comes from NCERT’s *India and the Contemporary World – II*. Open a picture to see the textbook chapter. The chapter title takes you to my notes, where I explain the main ideas, source boxes and key terms. For a quick revision test, open a timeline and cover the explanation column.
+[![Maths](./PDF%20%28AI%29/Previews/maths.svg)](#maths) | [![Science](./PDF%20%28AI%29/Previews/science.svg)](#science) | [![Social Science](./PDF%20%28AI%29/Previews/social-science.svg)](#social-science) | [![Languages](./PDF%20%28AI%29/Previews/languages.svg)](#languages)
+:---: | :---: | :---: | :---:
 
-| Textbook preview | Chapter and revision question |
-| :---: | --- |
-| [<img src="./PDF%20%28AI%29/Previews/history-1.jpg" width="154" alt="Sorrieu’s procession of nations">](./PDF%20%28AI%29/NCERT%20-%20The%20Rise%20of%20Nationalism%20in%20Europe.pdf) | **1. [The Rise of Nationalism in Europe](./Summary%20-%20The%20Rise%20of%20Nationalism%20in%20Europe.md)**<br><br>**Why is there a German flag in an 1848 picture if Germany united in 1871?** Sorrieu painted a political hope. Follow that hope through the Age of Revolutions and the Frankfurt Parliament to the wars of unification.<br><br>[Timeline](./Summary%20-%20The%20Rise%20of%20Nationalism%20in%20Europe.md#timeline) · [NCERT PDF](./PDF%20%28AI%29/NCERT%20-%20The%20Rise%20of%20Nationalism%20in%20Europe.pdf) |
-| [<img src="./PDF%20%28AI%29/Previews/history-2.jpg" width="154" alt="Gandhi on the Dandi March">](./PDF%20%28AI%29/NCERT%20-%20Nationalism%20in%20India.pdf) | **2. [Nationalism in India](./Summary%20-%20Nationalism%20in%20India.md)**<br><br>**Why did Gandhi choose salt?** A tax on an everyday necessity connected a national demand to household expenses. Compare what swaraj meant to tenants in Awadh and plantation workers in Assam.<br><br>[Timeline](./Summary%20-%20Nationalism%20in%20India.md#timeline) · [NCERT PDF](./PDF%20%28AI%29/NCERT%20-%20Nationalism%20in%20India.pdf) |
-| [<img src="./PDF%20%28AI%29/Previews/history-3.jpg" width="154" alt="Emigrants aboard a ship bound for America">](./PDF%20%28AI%29/NCERT%20-%20The%20Making%20of%20a%20Global%20World.pdf) | **3. [The Making of a Global World](./Summary%20-%20The%20Making%20of%20a%20Global%20World.md)**<br><br>**What connects a British loaf of bread to a family crossing the Atlantic?** Trace the demand for grain through overseas farms, railway investment and migration.<br><br>[Timeline](./Summary%20-%20The%20Making%20of%20a%20Global%20World.md#timeline) · [NCERT PDF](./PDF%20%28AI%29/NCERT%20-%20The%20Making%20of%20a%20Global%20World.pdf) |
-| [<img src="./PDF%20%28AI%29/Previews/history-4.jpg" width="154" alt="Dawn of the Century and its vision of progress">](./PDF%20%28AI%29/NCERT%20-%20The%20Age%20of%20Industrialisation.pdf) | **4. [The Age of Industrialisation](./Summary%20-%20The%20Age%20of%20Industrialisation.md)**<br><br>**Who is missing from this celebration of machines?** Look at the work of cottage spinners, mill hands and Indian weavers to see why a new invention could raise output and threaten a livelihood.<br><br>[Timeline](./Summary%20-%20The%20Age%20of%20Industrialisation.md#timeline) · [NCERT PDF](./PDF%20%28AI%29/NCERT%20-%20The%20Age%20of%20Industrialisation.pdf) |
-| [<img src="./PDF%20%28AI%29/Previews/history-5.jpg" width="154" alt="Decorated pages from Gutenberg’s Bible">](./PDF%20%28AI%29/NCERT%20-%20Print%20Culture%20and%20the%20Modern%20World.pdf) | **5. [Print Culture and the Modern World](./Summary%20-%20Print%20Culture%20and%20the%20Modern%20World.md)**<br><br>**Why do copies of the same printed Bible look different?** The press reproduced the words, while artists still decorated pages by hand. Follow the changing relationship between printers, authors and readers.<br><br>[Timeline](./Summary%20-%20Print%20Culture%20and%20the%20Modern%20World.md#timeline) · [NCERT PDF](./PDF%20%28AI%29/NCERT%20-%20Print%20Culture%20and%20the%20Modern%20World.pdf) |
+### Maths
 
-### Try a ten-minute revision session
+I keep formulas and worked problems in separate files so I can try a question before looking at the solution. For example, the first problem in Exercise 7.1 asks for the distance between (2, 3) and (4, 1). Sketch the points, find the horizontal and vertical distances, then check your answer against the working.
 
-1. **Recall for two minutes.** Pick a picture and answer its question without opening the notes.
-2. **Read for five minutes.** Check the relevant section. Find one detail from a source box that supports your answer.
-3. **Write for three minutes.** Close the note and explain the cause, event and consequence in your own words. Check the dates against the timeline.
+| Topic | Formula sheet | Worked exercises |
+| --- | --- | --- |
+| Real Numbers | [Formulas](./Formulas%20-%20Real%20Numbers.md) | [1.1](./Exercise%201.1.md) · [1.2](./Exercise%201.2.md) |
+| Pair of Linear Equations | [Formulas](./Formulas%20-%20Pair%20of%20Linear%20Equations.md) | [3.1](./Exercise%203.1.md) · [3.2](./Exercise%203.2.md) · [3.3](./Exercise%203.3.md) |
+| Quadratic Equations | [Formulas](./Formulas%20-%20Quadratic%20Equations.md) | [4.1](./Exercise%204.1.md) · [4.2](./Exercise%204.2.md) · [4.3](./Exercise%204.3.md) |
+| Arithmetic Progression | [Formulas](./Formulas%20-%20Arithmetic%20Progression.md) | [5.1](./Exercise%205.1.md) · [5.2](./Exercise%205.2.md) · [5.3](./Exercise%205.3.md) |
+| Coordinate Geometry | [Formulas](./Formulas%20-%20Coordinate%20Geometry.md) | [7.1](./Exercise%207.1.md) · [7.2](./Exercise%207.2.md) |
+| Introduction to Trigonometry | [Formulas](./Formulas%20-%20Introduction%20to%20Trigonometry.md) | [8.1](./Exercise%208.1.md) · [8.2](./Exercise%208.2.md) · [8.3](./Exercise%208.3.md) |
+| Statistics | [Formulas](./Formulas%20-%20Statistics.md) | [13.1](./Exercise%2013.1.md) · [13.2](./Exercise%2013.2.md) · [13.3](./Exercise%2013.3.md) |
 
-## Study notes by subject
+### Science
 
-On GitHub, try [prime factorisation](./Exercise%201.1.md), [Life Processes](./Life%20Processes.md), [Agriculture](./Agriculture.md) or [Dust of Snow](./Summary%20-%20Dust%20of%20Snow.md).
+- **Biology** · Start with [Life Processes](./Life%20Processes.md) for the whole chapter, then use [Photosynthesis](./Photosynthesis.md) to revisit how plants make food. [Control and Coordination](./Control%20and%20Coordination.md) covers how organisms respond to changes.
+- **Chemistry** · Practise describing reactions in [Chemical Reactions and Equations](./Chemical%20Reactions%20and%20Equations.md), then apply those ideas to neutralisation in [Acids, Bases and Salts](./Acids%20Bases%20and%20Salts.md).
+- **Physics** · The [Class 10 formula sheet](./Class%2010%20Physics.md) starts with light. Use it to check the mirror formula, magnification and refractive index when solving numericals.
 
-In Obsidian, open a subject below and look at **Backlinks**. For example, the History page collects notes that link to `[[history]]`, so you can move between chapters without remembering filenames.
+### Social Science
 
-| Area | Subject notes |
+| Subject | Where to start | What to look for |
+| --- | --- | --- |
+| Geography | [Resources and Development](./Resources%20and%20Development.md) · [Agriculture](./Agriculture.md) · [Map questions](./Term%20Exam%20-%20Map%20Questions.md) | Connect growing conditions with the regions where crops are grown. |
+| Economics | [Development](./Development.md) · [Average Income](./Average%20Income.md) · [Money and Credit](./Money%20and%20Credit.md) | Ask what an average can hide about how income is shared. |
+| Political Science | [Belgium and Sri Lanka](./Belgium%20and%20Sri%20Lanka.md) · [Federalism](./Key%20Features%20of%20Federalism.md) · [Decentralisation](./Decentralisation.md) | Compare how countries share power across communities and levels of government. |
+| History | [Europe](./Summary%20-%20The%20Rise%20of%20Nationalism%20in%20Europe.md) · [India](./Summary%20-%20Nationalism%20in%20India.md) · [Global trade](./Summary%20-%20The%20Making%20of%20a%20Global%20World.md) · [Industrialisation](./Summary%20-%20The%20Age%20of%20Industrialisation.md) · [Print culture](./Summary%20-%20Print%20Culture%20and%20the%20Modern%20World.md) | Each summary links to the textbook, explains source boxes and ends with a timeline. |
+
+### Languages
+
+For **English literature**, read [A Letter to God](./Summary%20-%20A%20Letter%20to%20God.md) and try the [textbook questions](./Textbook%20Exercises%20-%20A%20Letter%20to%20God.md) from memory. For poetry, start with [Dust of Snow](./Summary%20-%20Dust%20of%20Snow.md) and explain what changes the speaker’s mood.
+
+For **grammar and writing**, use [Reported Speech](./Reported%20Speech.md), [Tenses](./Tenses.md), [Letter Writing](./Summary%20-%20Letter%20Writing.md) and [Analytical Reports](./Summary%20-%20Analytical%20Report.md). The vault also has a [Malayalam subject tag](./Tags.../malayalam.md) for organising notes in Obsidian.
+
+## Finding a note
+
+**On GitHub**, press **t** on the repository page and type part of a filename. Search for `Summary -` for chapter revision, `Formulas -` for maths reference sheets or `Exercise` followed by a number for worked problems.
+
+**In Obsidian**, open the repository folder as a vault. A first line like `TAG: [[biology]]` links a note to its subject. Open that subject and use **Backlinks** to see the notes that point to it.
+
+| Area | Obsidian subject pages |
 | --- | --- |
 | Maths | [Maths](./Tags.../maths.md) |
 | Science | [Biology](./Tags.../biology.md), [Chemistry](./Tags.../chemistry.md), [Physics](./Tags.../physics.md) |
 | Social Science | [Economics](./Tags.../economics.md), [Geography](./Tags.../geography.md), [History](./Tags.../history.md), [Political Science](./Tags.../politics.md) |
 | Languages | [English](./Tags.../english.md), [Malayalam](./Tags.../malayalam.md) |
 
-## Board exam practice
+## Revising for boards
 
-Choose a subject from the [board exam paper collection](https://github.com/MadhuPurusho/Board-Exam-PYQs-And-Sample-Papers). Search for `SQP` for sample papers or a year for past papers. Try a section under timed conditions, then use the syllabus to mark the topics you need to revisit.
+I use the [syllabus checklist](./%F0%9F%93%9A%20Board%20exam%20syllabus..md) to pick a topic and the [study plan](./%F0%9F%93%9A%20Study%20plan..md) to decide when to revisit it. After reading, I close the note and try a question from the [past papers and sample papers](https://github.com/MadhuPurusho/Board-Exam-PYQs-And-Sample-Papers). If I get stuck, I write down the exact step I missed so I know what to practise next time.
 
-## Adding a note
+## Adding notes
 
-Start with the [note template](./Templates.../usual.md). Keep each chapter in its own Markdown file in the main folder. Put the subject on the first line, leave one blank line, then add the chapter heading.
-
-```markdown
-TAG: [[history]]
-
-# Nationalism in India
-```
-
-Save PDFs and other study materials in `PDF (AI)/` and link them from the chapter they belong to.
+Use the [note template](./Templates.../usual.md). Keep one Markdown file per chapter in the main folder, with the subject tag on the first line and a blank line before the heading. Save study PDFs and other generated materials in `PDF (AI)/` and link them from the relevant note.
