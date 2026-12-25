@@ -2,24 +2,30 @@ TAG: [[history]]
 
 # The Making of a Global World
 
-## Summary
+**CBSE 2026–27 · History 3**
 
-The chapter traces connections among people, goods, and ideas from pre-modern trade to modern globalisation. Trade routes, migration, conquest, and industrialisation reshaped economies. The Great Depression and post-war institutions changed global trade, followed by renewed integration in the late twentieth century.
+Only sections 1 to 1.3, from The Pre-modern World through Conquest, Disease and Trade (pp. 53–56). Sections 2 to 4.4 are for the interdisciplinary project.
 
-## Important Points
+[NCERT chapter](https://ncert.nic.in/textbook/pdf/jess303.pdf) · [Practice and answers, p. 4](<PDF (AI)/CBSE Class 10 Social Science 2027 - Important Questions and Answers.pdf#page=4>) · [[📚 Board exam syllabus.|Board checklist]]
 
-- Pre-modern trade routes carried goods, people, religions, and technologies across continents.
-- European conquest of the Americas and the spread of crops, disease, and migration transformed societies.
-- Nineteenth-century globalisation involved trade, labour migration, and capital flows under imperial power.
-- The Great Depression reduced prices, employment, and trade; after World War II, Bretton Woods institutions supported reconstruction and later technology accelerated globalisation.
+## Board revision for sections 1 to 1.3
+
+**Main argument.** Merchants, migrants and pilgrims linked distant societies long before factories. Those links carried beliefs and crops as well as goods. Conquest made the benefits and losses extremely unequal.
+
+1. **The pre-modern world.** Indus Valley ports traded with West Asia. Cowrie shells from the Maldives travelled as currency to China and East Africa.
+2. **1.1 Silk routes.** Several land and sea routes joined Asia, Europe and North Africa. Silk, pottery, spices and cloth moved west. Precious metals went east. Buddhist teachers and later Christian and Muslim travellers used these connections.
+3. **1.2 Food travels.** American crops such as potatoes, tomatoes, chillies and maize changed diets. In Ireland potatoes improved nutrition, but reliance on one crop turned blight into famine and migration.
+4. **1.3 Conquest, disease and trade.** European voyages connected Atlantic routes with older Indian Ocean networks. Silver from Peru and Mexico financed trade with Asia. Smallpox devastated communities with little immunity. Enslaved Africans supplied forced labour on plantations.
+
+**Explain why the world seemed smaller after 1500.** Trace one link from each ocean and then a consequence. Silver mined in America helped Europeans buy Asian goods. American plantations supplied Europe through forced migration from Africa.
+
+**Stop after the conquest section on p. 56.** The detailed chapter notes below are retained for both the written exam and the school project.
 
 [NCERT chapter 3](<PDF (AI)/NCERT - The Making of a Global World.pdf>)
 
 ## 1. A connected world before modern industry
 
-Imagine following a loaf of bread backwards from a British kitchen. Its wheat might have grown in Argentina on land cleared by migrants, travelled along a British-financed railway and crossed the Atlantic by steamship. A change in British food policy could therefore change jobs, landownership and diets thousands of kilometres away. The chapter traces how such connections developed and who benefited.
-
-Long before factories, travellers, pilgrims, merchants and migrants carried goods, knowledge, beliefs and diseases. Around 3000 BCE, coastal trade linked the Indus Valley with West Asia. Cowries from the Maldives circulated as money as far away as China and West Africa. A shell found far from its origin is evidence of exchange even when written records are scarce.
+Long before factories, travellers, pilgrims, merchants and migrants carried goods, knowledge, beliefs and diseases. Around 3000 BCE, coastal trade linked the Indus Valley with West Asia. Cowries from the Maldives circulated as money as far away as China and East Africa. A shell found far from its origin is evidence of exchange even when written records are scarce.
 
 ### Silk routes and food
 
@@ -35,7 +41,13 @@ Indigenous American populations had long been isolated from diseases circulating
 
 In Europe, poverty, overcrowding, religious persecution and disease encouraged emigration. Enslaved Africans were forcibly transported to produce sugar and cotton for European markets. As China restricted some overseas contacts and Atlantic commerce expanded, the centre of much world trade shifted westwards. Profits and losses were distributed very unequally.
 
+---
+
+**Interdisciplinary project only from here (NCERT sections 2–4.4).**
+
 ## 2. The nineteenth-century world economy, 1815–1914
+
+Imagine following a loaf of bread backwards from a British kitchen. Its wheat might have grown in Argentina on land cleared by migrants, travelled along a British-financed railway and crossed the Atlantic by steamship. A change in British food policy could therefore change jobs, landownership and diets thousands of kilometres away. The chapter traces how such connections developed and who benefited.
 
 ### Three flows
 
@@ -148,14 +160,14 @@ Newly independent countries inherited poverty and economies shaped around coloni
 
 From the 1960s rising US overseas expenditure weakened confidence in the dollar. Gold convertibility ended in 1971 and major currencies moved towards floating rates determined by markets. Developing countries increasingly borrowed from private western banks. Debt crises, unemployment and poverty followed in parts of Africa and Latin America. Meanwhile MNCs relocated production to lower-wage Asian economies. China's economic opening and the collapse of the Soviet bloc integrated more workers into world markets. Cheaper products for buyers and new manufacturing jobs came with greater competition between workers across countries.
 
-## Key terms for revision
+## Key terms for the full chapter
 
 - A **dissenter** rejects an established belief or authority. Religious dissent helps explain some early migration from Europe.
 - A **tariff** is a tax on imports. A **quota** restricts the quantity imported. Either can protect producers at home while increasing costs to buyers.
 - An **exchange rate** tells how much of one currency another will buy. Under a fixed system authorities defend a chosen value. A floating rate changes with demand and supply.
 - The **balance of payments** records a country's transactions with the rest of the world, including services and financial flows as well as goods.
 
-## Timeline
+## Full chapter timeline
 
 | When | What changed |
 |---|---|

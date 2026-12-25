@@ -94,7 +94,17 @@
           "y": 7,
           "w": 8,
           "h": 6,
-          "schedule": {},
+          "schedule": {
+            "chips": {},
+            "sources": [
+              {
+                "id": "ics-mxtxx9p0-6249",
+                "name": "Apple Calender",
+                "url": ""
+              }
+            ],
+            "eventNote": {}
+          },
           "id": "card-mu69sixh-3-7079",
           "fx": 0,
           "fw": 0.6629001883239172,

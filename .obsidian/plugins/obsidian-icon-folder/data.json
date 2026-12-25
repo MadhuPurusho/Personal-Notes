@@ -6,11 +6,11 @@
     "emojiStyle": "native",
     "iconColor": null,
     "recentlyUsedIcons": [
+      "LiNotebook",
+      "LiAlbum",
+      "LiNewspaper",
       "LiBookTemplate",
-      "LiMail",
-      "LiTags",
-      "LiDatabase",
-      "LiFolder"
+      "LiMail"
     ],
     "recentlyUsedIconsSize": 5,
     "rules": [],
@@ -38,5 +38,8 @@
   "Attachments...": "LiFolder",
   "Tags...": "LiTags",
   "main.md": "LiMail",
-  "Templates...": "LiBookTemplate"
+  "Templates...": "LiBookTemplate",
+  "PYQs and Sample": "LiNewspaper",
+  "PDF (AI)": "LiAlbum",
+  "Physical Notes.": "LiNotebook"
 }

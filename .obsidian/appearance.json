@@ -1,5 +1,6 @@
 {
   "cssTheme": "Pink Topaz",
   "accentColor": "#ffccbc",
-  "showRibbon": true
+  "showRibbon": true,
+  "baseFontSizeAction": true
 }

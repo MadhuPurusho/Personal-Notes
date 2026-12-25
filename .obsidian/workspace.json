@@ -4,34 +4,51 @@
     "type": "split",
     "children": [
       {
-        "id": "67715fdaf9860472",
+        "id": "729c8f5c462734aa",
         "type": "tabs",
         "children": [
           {
-            "id": "4c826d4a008d5188",
+            "id": "e906229650d05248",
             "type": "leaf",
             "state": {
-              "type": "markdown",
+              "type": "graph",
+              "state": {},
+              "icon": "lucide-git-fork",
+              "title": "Graph view"
+            }
+          },
+          {
+            "id": "71dcdb4dc5d8910f",
+            "type": "leaf",
+            "state": {
+              "type": "pdf",
               "state": {
-                "file": "README.md",
-                "mode": "source",
-                "source": false,
-                "backlinks": true,
-                "backlinkOpts": {
-                  "collapseAll": false,
-                  "extraContext": false,
-                  "sortOrder": "alphabetical",
-                  "showSearch": false,
-                  "searchQuery": "",
-                  "backlinkCollapsed": false,
-                  "unlinkedCollapsed": true
-                }
+                "file": "PYQs and Sample/30-2-2(Mathematics Standard).pdf",
+                "page": 1,
+                "zoom": 1
               },
-              "icon": "lucide-file",
-              "title": "README"
+              "icon": "lucide-file-text",
+              "title": "30-2-2(Mathematics Standard)"
+            }
+          },
+          {
+            "id": "5e83ffb4a7eee719",
+            "type": "leaf",
+            "state": {
+              "type": "pdf",
+              "state": {
+                "file": "PYQs and Sample/2-1-3 English L & L.pdf",
+                "page": 1,
+                "left": -8,
+                "top": 846,
+                "zoom": 1.9098971660636774
+              },
+              "icon": "lucide-file-text",
+              "title": "2-1-3 English L & L"
             }
           }
-        ]
+        ],
+        "currentTab": 2
       }
     ],
     "direction": "vertical"
@@ -233,45 +250,54 @@
       "pdf-plus:PDF++: Toggle auto-paste": false
     }
   },
-  "active": "4c826d4a008d5188",
+  "active": "5e83ffb4a7eee719",
   "lastOpenFiles": [
-    "README.md",
-    "Class 9 Physics.md",
-    "Summary - Letter Writing.md",
-    "Summary - Glimpses of India.md",
-    "Summary - Determiners.md",
-    "Summary - Subject-Verb Agreement.md",
-    "Summary - Reported Speech.md",
-    "Summary - Tenses.md",
-    "Summary - Analytical Report.md",
-    "Summary - The Necklace.md",
-    "Summary - The Making of a Scientist.md",
-    "Summary - The Tale of Custard the Dragon.md",
-    "Summary - Fog.md",
-    "Summary - The Trees.md",
-    "Summary - Madam Rides the Bus.md",
-    "Summary - Mijbil the Otter.md",
-    "Board Exam/README.md",
-    "Class 10 Physics.md",
-    "📚 Study plan..md",
-    "📚 Board exam syllabus..md",
+    "PYQs and Sample/2-1-2_English (Lang. & Lit.).pdf",
+    "PYQs and Sample/2_C_1 English Language and Literature.pdf",
+    "PYQs and Sample/2_2_3_English L & L.pdf",
+    "PDF (AI)/Class 10 Mathematics Standard Practice Bank.pdf",
+    "PDF (AI)/Nationalism in india.pdf",
+    "PDF (AI)/NCERT - The Making of a Global World.pdf",
+    "PDF (AI)/NCERT - Nationalism in India.pdf",
+    "PDF (AI)/Grammar Worksheet.pdf",
+    "PYQs and Sample/30-2-2(Mathematics Standard).pdf",
+    "Exercise 1.1.md",
     "main.md",
-    "Accomodation in Belgium.md",
-    "Matter in Our Surroundings.md",
-    "Forces in Fluids.md",
-    "Acids Bases and Salts.md",
-    "Chemical Reactions and Equations.md",
-    "Nationalism in india.pdf",
-    "The rise of nationalism.pdf",
-    "Water Resources.pdf",
-    "Attachments.../Pasted image 20260923203247.png",
-    "Grammar Worksheet.pdf",
-    "Templates...",
-    "Database.base",
-    "Tags...",
-    "Templates",
-    "Excalidraw...",
-    "Untitled.canvas",
-    "Attachments..."
+    "README.md",
+    "PDF (AI)/Class 10 Science - Exam Practice and Answers (PT3).pdf",
+    "Physical Notes./modals.pdf",
+    "Summary - The Necklace.md",
+    "Summary - Outcomes of Democracy.md",
+    "Summary - The Trees.md",
+    "Summary - The Ball Poem.md",
+    "Summary - Sectors of the Indian Economy.md",
+    "Summary - Reported Speech.md",
+    "Summary - Power-sharing.md",
+    "Summary - Political Parties.md",
+    "AGENTS.md",
+    "Summary - Consumer Rights.md",
+    "Summary - Globalisation and the Indian Economy.md",
+    "Summary - Money and Credit.md",
+    "Summary - Development.md",
+    "Summary - Gender, Religion and Caste.md",
+    "Summary - Federalism.md",
+    "Summary - Lifelines of National Economy.md",
+    "Summary - Manufacturing Industries.md",
+    "Summary - Minerals and Energy Resources.md",
+    "Summary - Agriculture.md",
+    "Summary - Water Resources.md",
+    "Summary - Forest and Wildlife Resources.md",
+    "Summary - Resources and Development.md",
+    "tmp/pdfs/science-pt.z40UQm/final-overview.png",
+    "tmp/pdfs/science-pt.z40UQm/final-5.png",
+    "tmp/pdfs/science-pt.z40UQm/final-4.png",
+    "tmp/pdfs/science-pt.z40UQm/final-3.png",
+    "tmp/pdfs/science-pt.z40UQm/final-2.png",
+    "tmp/pdfs/science-pt.z40UQm/final-1.png",
+    "tmp/pdfs/science-pt.z40UQm/page-5.png",
+    "tmp/pdfs/science-pt.z40UQm/page-4.png",
+    "tmp/pdfs/science-pt.z40UQm/page-3.png",
+    "tmp/pdfs/science-pt.z40UQm/page-2.png",
+    "Untitled.canvas"
   ]
 }

@@ -2,6 +2,27 @@ TAG: [[history]]
 
 # The Rise of Nationalism in Europe
 
+**CBSE 2026–27 · History 1**
+
+Full chapter for the written paper.
+
+[NCERT chapter](https://ncert.nic.in/textbook/pdf/jess301.pdf) · [Practice and answers, p. 2](<PDF (AI)/CBSE Class 10 Social Science 2027 - Important Questions and Answers.pdf#page=2>) · [[📚 Board exam syllabus.|Board checklist]]
+
+## Board revision
+
+| Question | Evidence to use |
+|---|---|
+| How did France turn subjects into citizens? | **1789** transferred sovereignty to the people. The tricolour, *la patrie*, *le citoyen*, a common legal system and uniform measures made unity tangible. |
+| Why did reactions to Napoleon change? | The **1804 Civil Code** protected property and removed privileges of birth. Censorship, taxes and conscription made French rule oppressive. |
+| What did liberals want? | Constitutional rule, equality before law and economic freedom. Voting still excluded most women and propertyless men. The **Zollverein (1834)** reduced customs barriers. |
+| Why did the 1848 effort fail? | Frankfurt liberals offered a crown subject to parliament. The Prussian king rejected it. Monarchs had armies, the middle class lost workers’ support and women remained spectators. |
+| How did unification actually happen? | Compare Bismarck’s wars and the **1871** proclamation with Mazzini’s ideas, Cavour’s diplomacy, Garibaldi’s volunteers and Victor Emmanuel II in **1861**. Britain grew through parliamentary union and English dominance. |
+| Why did nationalism produce tension? | Ottoman decline, rival claims based on Balkan history and competition among great powers made a single territory the object of several national ambitions. |
+
+**Picture question.** For Marianne or Germania, identify the nation, point to a visible detail and explain its meaning. Broken chains suggest freedom. Oak leaves signify heroism. A crown of oak leaves on Germania is different from Marianne’s red cap.
+
+**Try from memory.** Explain how the 1815 settlement, Romantic culture and the revolts of 1830 and 1848 illustrate competing visions of Europe.
+
 ## Summary
 
 The French Revolution introduced the idea that a nation belonged to its citizens rather than a dynasty. Nineteenth-century liberal and nationalist movements challenged monarchies, while cultural symbols helped people imagine shared identities. Political struggles and wars eventually unified Germany and Italy and heightened tensions within multi-ethnic empires.

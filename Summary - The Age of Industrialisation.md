@@ -2,6 +2,21 @@ TAG: [[history]]
 
 # The Age of Industrialisation
 
+**CBSE 2026–27 · History 4**
+
+Periodic assessment only. Leave this out of written board revision.
+
+[NCERT chapter](https://ncert.nic.in/textbook/pdf/jess304.pdf) · [Practice and answers, p. 24](<PDF (AI)/CBSE Class 10 Social Science 2027 - Important Questions and Answers.pdf#page=24>) · [[📚 Board exam syllabus.|Board checklist]]
+
+## Periodic assessment revision
+
+- **Before factories**, merchants advanced money and raw materials to rural households. Guild restrictions limited urban expansion. Small farmers welcomed extra income and could keep cultivating their plots.
+- **Why hand labour survived.** Labour was abundant, machinery was expensive to maintain, demand was often seasonal and affluent buyers valued individually finished goods. A mechanical invention alone cannot explain how fast a factory adopted it.
+- **Weavers under Company rule.** A paid *gomastha* supervised supplies. Advances tied a weaver to the Company, limited other buyers and weakened bargaining over price.
+- **Two pressures on Indian textiles.** Manchester cloth competed with local products. During the American Civil War, British buyers turned to India for cotton, raising the cost of yarn for local producers.
+- **Adaptation and expansion.** The fly shuttle raised handloom output. Swadeshi encouraged Indian goods. During the First World War British imports fell and Indian mills took military orders.
+- **Read an advertisement.** Identify the audience and the promise. A Manchester label might suggest quality, a deity could make the product familiar, and a Swadeshi appeal could turn buying into a patriotic act.
+
 ## Summary
 
 Industrialisation was gradual and uneven. Before factories, merchants relied on rural workers and putting-out systems; mechanised factories later expanded. In India, colonial policies harmed many traditional industries while Indian entrepreneurs and workers built new industries, and hand production continued alongside machines.

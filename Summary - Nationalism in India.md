@@ -2,6 +2,33 @@ TAG: [[history]]
 
 # Nationalism in India
 
+**CBSE 2026–27 · History 2**
+
+Full chapter and History map work (2 marks).
+
+[NCERT chapter](https://ncert.nic.in/textbook/pdf/jess302.pdf) · [Practice and answers, p. 3](<PDF (AI)/CBSE Class 10 Social Science 2027 - Important Questions and Answers.pdf#page=3>) · [[📚 Board exam syllabus.|Board checklist]] · [Blank map](https://surveyofindia.gov.in/UserFiles/files/1_16-state%20boundary.pdf)
+
+## Board revision
+
+**Keep the movements distinct.** The Rowlatt agitation challenged detention without trial in 1919. Non-Cooperation withdrew support from colonial institutions in 1920–22. Civil Disobedience in 1930 deliberately broke laws, beginning with salt. Quit India in 1942 demanded immediate British withdrawal.
+
+**For a group-based answer**, give a demand, an action and a limit. Rich peasants wanted lower revenue and organised boycotts. They were disappointed when the 1931 pact left revenue unchanged. Poor tenants wanted rent remission, which Congress hesitated to support for fear of losing landlords.
+
+### Map work for 2 marks
+
+| Place | What to recognise |
+|---|---|
+| Calcutta (Kolkata), West Bengal | September 1920 Congress session, agreement on Non-Cooperation with Khilafat |
+| Nagpur, Maharashtra | December 1920 Congress session, adoption of the programme |
+| Madras (Chennai), Tamil Nadu | 1927 Congress session, decision to boycott the Simon Commission |
+| Champaran, north Bihar | Indigo cultivators and the plantation system |
+| Kheda, Gujarat | Crop failure and demand for relief from land revenue |
+| Ahmedabad, Gujarat | Cotton mill workers’ satyagraha |
+| Amritsar, Punjab | Jallianwala Bagh, 13 April 1919 |
+| Dandi, Gujarat | Salt law broken on 6 April 1930 |
+
+**Check the clue.** Three sites are in Gujarat. Labour points to Ahmedabad, revenue to Kheda and salt to coastal Dandi. The 1929 Lahore session matters for the chronology but is outside this map list.
+
 ## Summary
 
 World War I intensified economic hardship and political discontent. Gandhi’s satyagraha and the Non-Cooperation and Civil Disobedience movements brought diverse groups into the freedom struggle, though their experiences and aims differed. The Salt March became a powerful symbol, while cultural symbols helped create collective belonging.
@@ -110,6 +137,10 @@ After Khilafat declined, closer links between parts of Congress and Hindu nation
 - **Flags.** Bengal's Swadeshi tricolour carried eight lotuses for provinces and a crescent for Hindu-Muslim unity. Gandhi's 1921 red, green and white flag carried the spinning wheel. Carrying it in a procession publicly challenged colonial authority.
 - **Rewriting history.** Accounts of past achievements in mathematics, art, science, law and trade challenged colonial claims of inferiority. **Source E**, from Tarinicharan Chattopadhyay’s 1858 history, contrasts an admired ancient past with present subjection. Such writing could restore confidence, yet identifying Indian greatness exclusively with Hindu history could exclude other communities.
 
+## 7. Quit India, 1942
+
+The failure of the Cripps Mission and wartime hardship deepened opposition to colonial rule. On **14 July 1942** the Congress Working Committee at Wardha called for the British to leave. On **8 August**, the All India Congress Committee in Bombay endorsed the call for a non-violent mass struggle. Gandhi gave the **“Do or Die”** call. Despite arrests, students, workers, peasants and women took part. Hartals, demonstrations and processions disrupted colonial administration. NCERT highlights Aruna Asaf Ali, Matangini Hazra in Bengal, Kanaklata Barua in Assam and Rama Devi in Odisha. In a picture question, look for the date and the procession caption before identifying the movement.
+
 ## Key terms for revision
 
 - **Forced recruitment** compels people to join an army. A **hartal** is a collective stoppage of work to protest.
@@ -133,3 +164,4 @@ After Khilafat declined, closer links between parts of Congress and Hindu nation
 | March–December 1931 | The pact suspended protest. London negotiations failed. |
 | 1932 | Civil Disobedience resumed. The September Poona Pact settled the immediate electorate dispute. |
 | 1934 | The movement subsided, leaving unresolved questions about representation and economic justice. |
+| July–August 1942 | Wardha resolution and Bombay endorsement of Quit India. |

@@ -31,13 +31,6 @@
         "type": "FILES",
         "pattern": "📚 Board exam syllabus..md",
         "patternType": "STRICT"
-      },
-      {
-        "name": "",
-        "active": true,
-        "type": "FILES",
-        "pattern": "📚 Study plan..md",
-        "patternType": "STRICT"
       }
     ],
     "frontMatter": [
@@ -67,6 +60,13 @@
         "type": "FILES_AND_DIRECTORIES",
         "pattern": "",
         "patternType": "WILDCARD"
+      },
+      {
+        "name": "",
+        "active": true,
+        "type": "DIRECTORIES",
+        "pattern": "output",
+        "patternType": "STRICT"
       }
     ],
     "frontMatter": [

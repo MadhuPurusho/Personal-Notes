@@ -2,6 +2,26 @@ TAG: [[history]]
 
 # Print Culture and the Modern World
 
+**CBSE 2026–27 · History 5**
+
+Full chapter for the written paper.
+
+[NCERT chapter](https://ncert.nic.in/textbook/pdf/jess305.pdf) · [Practice and answers, p. 5](<PDF (AI)/CBSE Class 10 Social Science 2027 - Important Questions and Answers.pdf#page=5>) · [[📚 Board exam syllabus.|Board checklist]]
+
+## Board revision
+
+| Theme | Example and explanation |
+|---|---|
+| East Asia | China’s civil service examinations sustained demand for woodblock books. Japanese illustrated books and prints reached urban readers. |
+| Europe | Gutenberg combined a press and movable metal type. More copies reduced the cost per book. Ballads were read aloud, so even people who could not read encountered print. |
+| Debate and control | Luther’s **1517** theses circulated rapidly. The Church feared unauthorised interpretations and began its Index of Prohibited Books in **1558**. |
+| France | Enlightenment criticism, public discussion and caricatures weakened reverence for monarchy. Readers interpreted conflicting views for themselves. Avoid treating print as the sole cause of revolution. |
+| Indian reform | Rammohun Roy’s *Sambad Kaumudi* and the opposing *Samachar Chandrika* show how competing sides used the same medium. |
+| New voices | Rashsundari Debi’s *Amar Jiban*, Phule’s *Gulamgiri* and Kashibaba’s writing on caste and class show how readers became authors. |
+| Colonial censorship | The **Vernacular Press Act of 1878** allowed warnings and seizure of presses. Nationalist newspapers still publicised abuses and mobilised readers. |
+
+**For a source question**, identify the speaker and audience. Explain who gained access to ideas, whose authority was challenged and how that authority responded. Link each claim to something visible in the passage or picture.
+
 ## Summary
 
 Printing transformed the circulation of knowledge and ideas, spreading from early Asian printing to Europe after Gutenberg. Print encouraged debate, reform, and political awareness, but authorities feared dissent. In India, printing in many languages supported public debate, social reform, literature, and nationalism.

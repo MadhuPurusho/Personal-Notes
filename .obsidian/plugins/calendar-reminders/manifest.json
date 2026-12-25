@@ -1,0 +1,9 @@
+{
+  "id": "calendar-reminders",
+  "name": "Calendar Reminders",
+  "version": "1.0.0",
+  "minAppVersion": "1.5.0",
+  "description": "Show macOS notifications before events in Apple Calendar.",
+  "author": "Madhav",
+  "isDesktopOnly": true
+}
